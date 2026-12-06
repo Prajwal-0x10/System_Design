@@ -46,6 +46,10 @@ When a user wants to request data from the app, it gets the key, and the user's 
    │   (e.g. S3)       │  [Read | Write | Delete]
    └───────────────────┘
 ```
+**Benefits of Object Storage:**
+- It is very cheap.
+- It is very safe.
+- It has a huge amount of storage — nearly unlimited.
 
 **Chunking** can be used to divide data into multiple chunks and store them so they can be read and downloaded in a more efficient manner.
 
